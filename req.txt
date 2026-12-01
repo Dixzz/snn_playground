@@ -1,0 +1,6 @@
+#pydantic
+#pymongo
+#python-dotenv
+#uvicorn
+numpy
+matplotlib
